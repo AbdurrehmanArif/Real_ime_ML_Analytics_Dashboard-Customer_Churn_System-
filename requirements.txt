@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pandas
+scikit-learn
+joblib
+python-dotenv
+streamlit
+plotly
+requests
